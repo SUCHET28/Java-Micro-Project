@@ -87,10 +87,8 @@ public class MainActivity extends AppCompatActivity implements ExpenseAdapter.On
         fabAddExpense.setOnClickListener(v ->
                 startActivity(new Intent(MainActivity.this, AddExpenseActivity.class)));
 
-        tvViewAll.setOnClickListener(v -> {
-            startActivity(new Intent(MainActivity.this, ExpenseHistoryActivity.class));
-            overridePendingTransition(0, 0);
-        });
+        tvViewAll.setOnClickListener(v ->
+                startActivity(new Intent(MainActivity.this, ExpenseHistoryActivity.class)));
 
         setupBottomNavigation(bottomNav);
         BudgetNotificationHelper.requestNotificationPermissionIfNeeded(this);
@@ -223,15 +221,12 @@ public class MainActivity extends AppCompatActivity implements ExpenseAdapter.On
                 return true;
             } else if (id == R.id.nav_history) {
                 startActivity(new Intent(this, ExpenseHistoryActivity.class));
-                overridePendingTransition(0, 0);
                 return true;
             } else if (id == R.id.nav_analytics) {
                 startActivity(new Intent(this, AnalyticsActivity.class));
-                overridePendingTransition(0, 0);
                 return true;
             } else if (id == R.id.nav_budget) {
                 startActivity(new Intent(this, BudgetActivity.class));
-                overridePendingTransition(0, 0);
                 return true;
             }
             return false;

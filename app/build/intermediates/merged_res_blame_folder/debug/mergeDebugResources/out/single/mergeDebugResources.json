@@ -1,98 +1,90 @@
 [
     {
-        "merged": "C:\\Users\\V SUCHET\\.gradle\\daemon\\9.4.1\\com.example.expensetracker.app-debug-31:\\menu_bottom_nav_menu.xml.flat",
-        "source": "C:\\Users\\V SUCHET\\.gradle\\daemon\\9.4.1\\com.example.expensetracker.app-main-33:\\menu\\bottom_nav_menu.xml"
+        "merged": "com.example.expensetracker.app-debug-31:/menu_bottom_nav_menu.xml.flat",
+        "source": "com.example.expensetracker.app-main-33:/menu/bottom_nav_menu.xml"
     },
     {
-        "merged": "C:\\Users\\V SUCHET\\.gradle\\daemon\\9.4.1\\com.example.expensetracker.app-debug-31:\\drawable_ic_add.xml.flat",
-        "source": "C:\\Users\\V SUCHET\\.gradle\\daemon\\9.4.1\\com.example.expensetracker.app-main-33:\\drawable\\ic_add.xml"
+        "merged": "com.example.expensetracker.app-debug-31:/drawable_ic_analytics.xml.flat",
+        "source": "com.example.expensetracker.app-main-33:/drawable/ic_analytics.xml"
     },
     {
-        "merged": "C:\\Users\\V SUCHET\\.gradle\\daemon\\9.4.1\\com.example.expensetracker.app-debug-31:\\drawable_ic_calendar.xml.flat",
-        "source": "C:\\Users\\V SUCHET\\.gradle\\daemon\\9.4.1\\com.example.expensetracker.app-main-33:\\drawable\\ic_calendar.xml"
+        "merged": "com.example.expensetracker.app-debug-31:/layout_item_expense.xml.flat",
+        "source": "com.example.expensetracker.app-main-33:/layout/item_expense.xml"
     },
     {
-        "merged": "C:\\Users\\V SUCHET\\.gradle\\daemon\\9.4.1\\com.example.expensetracker.app-debug-31:\\layout_activity_budget.xml.flat",
-        "source": "C:\\Users\\V SUCHET\\.gradle\\daemon\\9.4.1\\com.example.expensetracker.app-main-33:\\layout\\activity_budget.xml"
+        "merged": "com.example.expensetracker.app-debug-31:/layout_activity_expense_history.xml.flat",
+        "source": "com.example.expensetracker.app-main-33:/layout/activity_expense_history.xml"
     },
     {
-        "merged": "C:\\Users\\V SUCHET\\.gradle\\daemon\\9.4.1\\com.example.expensetracker.app-debug-31:\\drawable_ic_delete.xml.flat",
-        "source": "C:\\Users\\V SUCHET\\.gradle\\daemon\\9.4.1\\com.example.expensetracker.app-main-33:\\drawable\\ic_delete.xml"
+        "merged": "com.example.expensetracker.app-debug-31:/drawable_ic_delete.xml.flat",
+        "source": "com.example.expensetracker.app-main-33:/drawable/ic_delete.xml"
     },
     {
-        "merged": "C:\\Users\\V SUCHET\\.gradle\\daemon\\9.4.1\\com.example.expensetracker.app-debug-31:\\layout_activity_splash.xml.flat",
-        "source": "C:\\Users\\V SUCHET\\.gradle\\daemon\\9.4.1\\com.example.expensetracker.app-main-33:\\layout\\activity_splash.xml"
+        "merged": "com.example.expensetracker.app-debug-31:/drawable_ic_search.xml.flat",
+        "source": "com.example.expensetracker.app-main-33:/drawable/ic_search.xml"
     },
     {
-        "merged": "C:\\Users\\V SUCHET\\.gradle\\daemon\\9.4.1\\com.example.expensetracker.app-debug-31:\\drawable_bg_card_gradient.xml.flat",
-        "source": "C:\\Users\\V SUCHET\\.gradle\\daemon\\9.4.1\\com.example.expensetracker.app-main-33:\\drawable\\bg_card_gradient.xml"
+        "merged": "com.example.expensetracker.app-debug-31:/layout_item_category_summary.xml.flat",
+        "source": "com.example.expensetracker.app-main-33:/layout/item_category_summary.xml"
     },
     {
-        "merged": "C:\\Users\\V SUCHET\\.gradle\\daemon\\9.4.1\\com.example.expensetracker.app-debug-31:\\drawable_ic_app_logo.xml.flat",
-        "source": "C:\\Users\\V SUCHET\\.gradle\\daemon\\9.4.1\\com.example.expensetracker.app-main-33:\\drawable\\ic_app_logo.xml"
+        "merged": "com.example.expensetracker.app-debug-31:/drawable_ic_add.xml.flat",
+        "source": "com.example.expensetracker.app-main-33:/drawable/ic_add.xml"
     },
     {
-        "merged": "C:\\Users\\V SUCHET\\.gradle\\daemon\\9.4.1\\com.example.expensetracker.app-debug-31:\\layout_activity_analytics.xml.flat",
-        "source": "C:\\Users\\V SUCHET\\.gradle\\daemon\\9.4.1\\com.example.expensetracker.app-main-33:\\layout\\activity_analytics.xml"
+        "merged": "com.example.expensetracker.app-debug-31:/drawable_ic_budget.xml.flat",
+        "source": "com.example.expensetracker.app-main-33:/drawable/ic_budget.xml"
+    },
+    {
+        "merged": "com.example.expensetracker.app-debug-31:/drawable_bg_card_gradient.xml.flat",
+        "source": "com.example.expensetracker.app-main-33:/drawable/bg_card_gradient.xml"
+    },
+    {
+        "merged": "com.example.expensetracker.app-debug-31:/drawable_bg_category_badge.xml.flat",
+        "source": "com.example.expensetracker.app-main-33:/drawable/bg_category_badge.xml"
+    },
+    {
+        "merged": "com.example.expensetracker.app-debug-31:/layout_activity_edit_expense.xml.flat",
+        "source": "com.example.expensetracker.app-main-33:/layout/activity_edit_expense.xml"
+    },
+    {
+        "merged": "com.example.expensetracker.app-debug-31:/drawable_ic_history.xml.flat",
+        "source": "com.example.expensetracker.app-main-33:/drawable/ic_history.xml"
+    },
+    {
+        "merged": "com.example.expensetracker.app-debug-31:/drawable_ic_dashboard.xml.flat",
+        "source": "com.example.expensetracker.app-main-33:/drawable/ic_dashboard.xml"
+    },
+    {
+        "merged": "com.example.expensetracker.app-debug-31:/layout_activity_add_expense.xml.flat",
+        "source": "com.example.expensetracker.app-main-33:/layout/activity_add_expense.xml"
     },
     {
         "merged": "com.example.expensetracker.app-debug-31:/layout_activity_budget.xml.flat",
         "source": "com.example.expensetracker.app-main-33:/layout/activity_budget.xml"
     },
     {
-        "merged": "C:\\Users\\V SUCHET\\.gradle\\daemon\\9.4.1\\com.example.expensetracker.app-debug-31:\\drawable_ic_analytics.xml.flat",
-        "source": "C:\\Users\\V SUCHET\\.gradle\\daemon\\9.4.1\\com.example.expensetracker.app-main-33:\\drawable\\ic_analytics.xml"
+        "merged": "com.example.expensetracker.app-debug-31:/layout_activity_splash.xml.flat",
+        "source": "com.example.expensetracker.app-main-33:/layout/activity_splash.xml"
     },
     {
-        "merged": "C:\\Users\\V SUCHET\\.gradle\\daemon\\9.4.1\\com.example.expensetracker.app-debug-31:\\layout_item_category_summary.xml.flat",
-        "source": "C:\\Users\\V SUCHET\\.gradle\\daemon\\9.4.1\\com.example.expensetracker.app-main-33:\\layout\\item_category_summary.xml"
+        "merged": "com.example.expensetracker.app-debug-31:/drawable_ic_edit.xml.flat",
+        "source": "com.example.expensetracker.app-main-33:/drawable/ic_edit.xml"
     },
     {
-        "merged": "C:\\Users\\V SUCHET\\.gradle\\daemon\\9.4.1\\com.example.expensetracker.app-debug-31:\\drawable_ic_history.xml.flat",
-        "source": "C:\\Users\\V SUCHET\\.gradle\\daemon\\9.4.1\\com.example.expensetracker.app-main-33:\\drawable\\ic_history.xml"
+        "merged": "com.example.expensetracker.app-debug-31:/drawable_ic_app_logo.xml.flat",
+        "source": "com.example.expensetracker.app-main-33:/drawable/ic_app_logo.xml"
+    },
+    {
+        "merged": "com.example.expensetracker.app-debug-31:/layout_activity_main.xml.flat",
+        "source": "com.example.expensetracker.app-main-33:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.example.expensetracker.app-debug-31:/drawable_ic_calendar.xml.flat",
+        "source": "com.example.expensetracker.app-main-33:/drawable/ic_calendar.xml"
     },
     {
         "merged": "com.example.expensetracker.app-debug-31:/layout_activity_analytics.xml.flat",
         "source": "com.example.expensetracker.app-main-33:/layout/activity_analytics.xml"
-    },
-    {
-        "merged": "C:\\Users\\V SUCHET\\.gradle\\daemon\\9.4.1\\com.example.expensetracker.app-debug-31:\\drawable_ic_search.xml.flat",
-        "source": "C:\\Users\\V SUCHET\\.gradle\\daemon\\9.4.1\\com.example.expensetracker.app-main-33:\\drawable\\ic_search.xml"
-    },
-    {
-        "merged": "C:\\Users\\V SUCHET\\.gradle\\daemon\\9.4.1\\com.example.expensetracker.app-debug-31:\\drawable_ic_budget.xml.flat",
-        "source": "C:\\Users\\V SUCHET\\.gradle\\daemon\\9.4.1\\com.example.expensetracker.app-main-33:\\drawable\\ic_budget.xml"
-    },
-    {
-        "merged": "C:\\Users\\V SUCHET\\.gradle\\daemon\\9.4.1\\com.example.expensetracker.app-debug-31:\\layout_activity_main.xml.flat",
-        "source": "C:\\Users\\V SUCHET\\.gradle\\daemon\\9.4.1\\com.example.expensetracker.app-main-33:\\layout\\activity_main.xml"
-    },
-    {
-        "merged": "C:\\Users\\V SUCHET\\.gradle\\daemon\\9.4.1\\com.example.expensetracker.app-debug-31:\\drawable_ic_edit.xml.flat",
-        "source": "C:\\Users\\V SUCHET\\.gradle\\daemon\\9.4.1\\com.example.expensetracker.app-main-33:\\drawable\\ic_edit.xml"
-    },
-    {
-        "merged": "C:\\Users\\V SUCHET\\.gradle\\daemon\\9.4.1\\com.example.expensetracker.app-debug-31:\\layout_item_expense.xml.flat",
-        "source": "C:\\Users\\V SUCHET\\.gradle\\daemon\\9.4.1\\com.example.expensetracker.app-main-33:\\layout\\item_expense.xml"
-    },
-    {
-        "merged": "C:\\Users\\V SUCHET\\.gradle\\daemon\\9.4.1\\com.example.expensetracker.app-debug-31:\\layout_activity_edit_expense.xml.flat",
-        "source": "C:\\Users\\V SUCHET\\.gradle\\daemon\\9.4.1\\com.example.expensetracker.app-main-33:\\layout\\activity_edit_expense.xml"
-    },
-    {
-        "merged": "C:\\Users\\V SUCHET\\.gradle\\daemon\\9.4.1\\com.example.expensetracker.app-debug-31:\\layout_activity_expense_history.xml.flat",
-        "source": "C:\\Users\\V SUCHET\\.gradle\\daemon\\9.4.1\\com.example.expensetracker.app-main-33:\\layout\\activity_expense_history.xml"
-    },
-    {
-        "merged": "C:\\Users\\V SUCHET\\.gradle\\daemon\\9.4.1\\com.example.expensetracker.app-debug-31:\\layout_activity_add_expense.xml.flat",
-        "source": "C:\\Users\\V SUCHET\\.gradle\\daemon\\9.4.1\\com.example.expensetracker.app-main-33:\\layout\\activity_add_expense.xml"
-    },
-    {
-        "merged": "C:\\Users\\V SUCHET\\.gradle\\daemon\\9.4.1\\com.example.expensetracker.app-debug-31:\\drawable_ic_dashboard.xml.flat",
-        "source": "C:\\Users\\V SUCHET\\.gradle\\daemon\\9.4.1\\com.example.expensetracker.app-main-33:\\drawable\\ic_dashboard.xml"
-    },
-    {
-        "merged": "C:\\Users\\V SUCHET\\.gradle\\daemon\\9.4.1\\com.example.expensetracker.app-debug-31:\\drawable_bg_category_badge.xml.flat",
-        "source": "C:\\Users\\V SUCHET\\.gradle\\daemon\\9.4.1\\com.example.expensetracker.app-main-33:\\drawable\\bg_category_badge.xml"
     }
 ]

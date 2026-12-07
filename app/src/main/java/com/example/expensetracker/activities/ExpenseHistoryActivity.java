@@ -258,19 +258,16 @@ public class ExpenseHistoryActivity extends AppCompatActivity implements Expense
             int id = item.getItemId();
             if (id == R.id.nav_dashboard) {
                 startActivity(new Intent(this, MainActivity.class));
-                overridePendingTransition(0, 0);
                 finish();
                 return true;
             } else if (id == R.id.nav_history) {
                 return true;
             } else if (id == R.id.nav_analytics) {
                 startActivity(new Intent(this, AnalyticsActivity.class));
-                overridePendingTransition(0, 0);
                 finish();
                 return true;
             } else if (id == R.id.nav_budget) {
                 startActivity(new Intent(this, BudgetActivity.class));
-                overridePendingTransition(0, 0);
                 finish();
                 return true;
             }

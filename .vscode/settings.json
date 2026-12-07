@@ -1,0 +1,7 @@
+{
+  "java.import.gradle.enabled": true,
+  "java.import.gradle.wrapper.enabled": true,
+  "java.jdt.ls.java.home": "C:\\Program Files\\Eclipse Adoptium\\jdk-25.0.4.101-hotspot",
+  "java.configuration.updateBuildConfiguration": "automatic",
+  "java.autobuild.enabled": true
+}
