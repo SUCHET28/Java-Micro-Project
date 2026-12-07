@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.example.expensetracker.ExpenseCalculatorTest" tests="7" skipped="0" failures="0" errors="0" timestamp="2026-12-07T03:55:07.918Z" hostname="LAPTOP-RCNTDR60" time="0.027">
+  <properties/>
+  <testcase name="testRemainingBudget_exceeded" classname="com.example.expensetracker.ExpenseCalculatorTest" time="0.006"/>
+  <testcase name="testBudgetUtilization_normal" classname="com.example.expensetracker.ExpenseCalculatorTest" time="0.001"/>
+  <testcase name="testRemainingBudget_withinLimit" classname="com.example.expensetracker.ExpenseCalculatorTest" time="0.0"/>
+  <testcase name="testBudgetStatusMessages" classname="com.example.expensetracker.ExpenseCalculatorTest" time="0.0"/>
+  <testcase name="testCategoryPercentage_normal" classname="com.example.expensetracker.ExpenseCalculatorTest" time="0.0"/>
+  <testcase name="testCategoryPercentage_zeroTotalSafe" classname="com.example.expensetracker.ExpenseCalculatorTest" time="0.0"/>
+  <testcase name="testBudgetUtilization_zeroBudgetSafe" classname="com.example.expensetracker.ExpenseCalculatorTest" time="0.0"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

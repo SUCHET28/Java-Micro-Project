@@ -1,0 +1,8 @@
+com.example.expensetracker.app-pngs-0 D:\Java Micro Project\app\build\generated\res\pngs\release
+com.example.expensetracker.app-updated_navigation_xml-1 D:\Java Micro Project\app\build\generated\updated_navigation_xml\release
+com.example.expensetracker.app-packageReleaseResources-2 D:\Java Micro Project\app\build\intermediates\incremental\release\packageReleaseResources\merged.dir
+com.example.expensetracker.app-packageReleaseResources-3 D:\Java Micro Project\app\build\intermediates\incremental\release\packageReleaseResources\stripped.dir
+com.example.expensetracker.app-release-4 D:\Java Micro Project\app\build\intermediates\merged_res\release\mergeReleaseResources
+com.example.expensetracker.app-main-5 D:\Java Micro Project\app\src\main\res
+com.example.expensetracker.app-release-6 D:\Java Micro Project\app\src\release\res
+gradleHome-0 C:\Users\V SUCHET\.gradle
