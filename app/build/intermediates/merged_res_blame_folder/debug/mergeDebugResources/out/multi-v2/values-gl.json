@@ -1,7 +1,7 @@
 {
     "logs": [
         {
-            "outputFile": "com.example.expensetracker.app-mergeDebugResources-29:/values-gl/values-gl.xml",
+            "outputFile": "com.example.expensetracker.app-mergeDebugResources-1:/values-gl/values-gl.xml",
             "map": [
                 {
                     "source": "C:\\Users\\V SUCHET\\.gradle\\caches\\9.4.1\\transforms\\171a9c77ab8f09dac9843cc43c7b5669\\transformed\\appcompat-1.7.0\\res\\values-gl\\values-gl.xml",

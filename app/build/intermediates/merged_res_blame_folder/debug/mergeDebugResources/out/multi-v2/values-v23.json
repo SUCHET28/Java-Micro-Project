@@ -1,7 +1,7 @@
 {
     "logs": [
         {
-            "outputFile": "com.example.expensetracker.app-mergeDebugResources-29:/values-v23/values-v23.xml",
+            "outputFile": "com.example.expensetracker.app-mergeDebugResources-1:/values-v23/values-v23.xml",
             "map": [
                 {
                     "source": "C:\\Users\\V SUCHET\\.gradle\\caches\\9.4.1\\transforms\\a74102a648068ee8b762fbde87c7ae0b\\transformed\\cardview-1.0.0\\res\\values-v23\\values-v23.xml",
